@@ -1,0 +1,92 @@
+"""Zero-dependency ChatGPT Search & AI citation readiness toolkit."""
+
+from __future__ import annotations
+
+from .answer_capsule import (
+    IDEAL_CAPSULE_MAX_WORDS,
+    IDEAL_CAPSULE_MIN_WORDS,
+    TARGET_SCHEMA_TYPES,
+    AnswerCapsule,
+    CitationReadinessReport,
+    JsonLdSummary,
+    ReadinessCheck,
+    analyze_html_capsule,
+    analyze_markdown_capsule,
+    parse_json_ld_blocks,
+)
+from .fetcher import (
+    DEFAULT_MAX_BYTES,
+    DEFAULT_MAX_REDIRECTS,
+    DEFAULT_TIMEOUT_S,
+    FetchResult,
+    FetchSecurityError,
+    ResponseTooLargeError,
+    assert_public_url,
+    fetch_text_safe,
+    is_private_or_reserved_ip,
+)
+from .ga4_regex import (
+    AI_REFERRAL_PROVIDERS,
+    PROVIDER_DISPLAY_NAMES,
+    build_bigquery_sql_filter,
+    build_ga4_session_source_regex,
+    build_looker_studio_case,
+    classify_ai_referrer,
+)
+from .robots_openai import (
+    OPENAI_BOTS,
+    VALID_PRESETS,
+    OpenAIRobotsAudit,
+    ParsedRobotsTxt,
+    PathDecision,
+    RobotsDiagnostic,
+    RobotsGroup,
+    RobotsRule,
+    audit_openai_robots,
+    evaluate_path,
+    generate_openai_robots_policy,
+    parse_robots_txt,
+)
+
+__version__ = "0.1.0"
+
+__all__ = [
+    "AI_REFERRAL_PROVIDERS",
+    "DEFAULT_MAX_BYTES",
+    "DEFAULT_MAX_REDIRECTS",
+    "DEFAULT_TIMEOUT_S",
+    "IDEAL_CAPSULE_MAX_WORDS",
+    "IDEAL_CAPSULE_MIN_WORDS",
+    "OPENAI_BOTS",
+    "PROVIDER_DISPLAY_NAMES",
+    "TARGET_SCHEMA_TYPES",
+    "VALID_PRESETS",
+    "AnswerCapsule",
+    "CitationReadinessReport",
+    "FetchResult",
+    "FetchSecurityError",
+    "JsonLdSummary",
+    "OpenAIRobotsAudit",
+    "ParsedRobotsTxt",
+    "PathDecision",
+    "ReadinessCheck",
+    "ResponseTooLargeError",
+    "RobotsDiagnostic",
+    "RobotsGroup",
+    "RobotsRule",
+    "__version__",
+    "analyze_html_capsule",
+    "analyze_markdown_capsule",
+    "assert_public_url",
+    "audit_openai_robots",
+    "build_bigquery_sql_filter",
+    "build_ga4_session_source_regex",
+    "build_looker_studio_case",
+    "classify_ai_referrer",
+    "evaluate_path",
+    "fetch_text_safe",
+    "generate_openai_robots_policy",
+    "is_private_or_reserved_ip",
+    "parse_json_ld_blocks",
+    "parse_robots_txt",
+]

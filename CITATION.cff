@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use chatgpt-seo in audits or research, please cite it as below."
+type: software
+title: "chatgpt-seo: Zero-Dependency RFC 9309 OpenAI Crawler Auditor, Answer Capsule Analyzer, and AI Search Referral Filter Generator"
+version: "0.1.0"
+date-released: "2026-12-31"
+license: MIT
+repository-code: "https://github.com/showinai/chatgpt-seo"
+url: "https://www.showinai.com/"
+authors:
+  - family-names: "Vance"
+    given-names: "Lucas"
+    email: "research@showinai.com"
+    affiliation: "ShowInAI Research, United States"
+    orcid: "https://orcid.org/0009-0004-1476-4367"
+keywords:
+  - chatgpt-seo
+  - oai-searchbot
+  - robots-txt
+  - rfc-9309
+  - answer-capsule
+  - json-ld
+  - ga4-regex
